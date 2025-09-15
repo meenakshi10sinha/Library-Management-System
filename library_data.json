@@ -1,0 +1,66 @@
+{
+  "books": [
+    {
+      "id": "e12bb873-3595-45eb-9c78-d107e1652b4b",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "isbn": "9780061120084",
+      "year": 1960,
+      "copies": 3,
+      "category": "Fiction",
+      "description": "A novel about racial injustice in the Deep South."
+    },
+    {
+      "id": "f87b365e-52d0-4382-ae17-fa7eb785976d",
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen, et al.",
+      "isbn": "9780262033848",
+      "year": 2009,
+      "copies": 2,
+      "category": "Computer Science",
+      "description": "Comprehensive textbook on algorithms."
+    },
+    {
+      "id": "360cf6f7-d974-4df2-bc6a-56376af81f88",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "isbn": "9780132350884",
+      "year": 2008,
+      "copies": 4,
+      "category": "Programming",
+      "description": "Principles and best practices for writing clean code."
+    },
+    {
+      "id": "378719f5-b253-44c6-ab4f-8e182a2c8054",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "isbn": "9780061122415",
+      "year": 1988,
+      "copies": 5,
+      "category": "Philosophy",
+      "description": "A fable about following your dream."
+    },
+    {
+      "id": "23ca4bd2-862b-4740-996c-50a4f07be66d",
+      "title": "Principles of Economics",
+      "author": "N. Gregory Mankiw",
+      "isbn": "9781133583231",
+      "year": 2014,
+      "copies": 2,
+      "category": "Economics",
+      "description": "Introductory textbook covering economics."
+    },
+    {
+      "id": "450fe16d-ada7-43ad-b310-760576c0f1d0",
+      "title": "harry styles",
+      "author": "harry styles",
+      "isbn": "7",
+      "year": 2000,
+      "copies": 23,
+      "category": "no",
+      "description": "no"
+    }
+  ],
+  "members": [],
+  "history": []
+}
